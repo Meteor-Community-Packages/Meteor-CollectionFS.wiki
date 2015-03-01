@@ -1,5 +1,3 @@
-### Insert from a Stream on the Server
-
 ```js
 // You must have a ReadStream with some data; it can be any stream.
 // We're using the standard output from a command as an example.
