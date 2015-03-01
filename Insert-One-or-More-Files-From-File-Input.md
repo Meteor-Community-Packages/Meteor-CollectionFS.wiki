@@ -1,5 +1,3 @@
-### Insert One or More Files From File Input
-
 In client code:
 
 ```js
