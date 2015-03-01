@@ -16,7 +16,7 @@ Welcome to the Meteor-CollectionFS wiki!
 [[How-to: Provide a download button]]  
 [[How-to: Customize the HTTP URLs and Headers]]  
 
-## Metadata
+### Metadata
 [[How-to: Add custom metadata to a file before inserting]]  
 [[How-to: Update existing file's metadata]]  
 
