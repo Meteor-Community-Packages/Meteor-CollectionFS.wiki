@@ -1,5 +1,3 @@
-### Insert from a Buffer on the Server
-
 In certain circumstances, it might be necessary to perform inserts on the server using data from a `Buffer` object. Here's an example:
 
 ```javascript
