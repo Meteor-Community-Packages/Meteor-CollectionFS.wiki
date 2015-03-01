@@ -15,3 +15,14 @@ request.get({url: url, encoding: null}, Meteor.bindEnvironment(function(e, r, bu
   });
 })).auth(null, null, true, accessToken);
 ```
+
+When calling [attachData](https://github.com/CollectionFS/Meteor-cfs-file/blob/master/api.md#fsfileattachdatadata-options-callbackanywhere)
+with a `Buffer`, you must provide the MIME type of the file through the second argument as shown above. Omitting this argument yields an exception.
+
+Further examples can be found [here](https://github.com/CollectionFS/Meteor-cfs-file/blob/master/tests/file-tests.js#L123).
+
+Caveats:
+
+* Downloading large files into a `Buffer` could potentially lead to memory issues. Use the method described in "Insert from a Stream on the Server" if possible.
+* Use of external HTTP library to make authenticated requests will be unnecessary once [issue 350](https://github.com/CollectionFS/Meteor-CollectionFS/issues/350)
+is resolved.
