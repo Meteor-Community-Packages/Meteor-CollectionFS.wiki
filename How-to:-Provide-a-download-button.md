@@ -1,5 +1,3 @@
-### How-to: Provide a download button
-
 Create a helper that returns your files:
 
 ```js
