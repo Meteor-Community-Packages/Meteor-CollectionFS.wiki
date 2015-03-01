@@ -1,5 +1,3 @@
-### Insert One Or More Files Dropped on an Element
-
 Install the `ui-dropped-event` package. It adds the `dropped` event to the Meteor templates.
 
 > Note the `FS.Utility.eachFile` utility function - it supports files from both `<input>` and `dropped` files.
