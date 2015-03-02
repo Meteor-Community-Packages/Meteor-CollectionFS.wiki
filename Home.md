@@ -25,6 +25,6 @@ Welcome to the Meteor-CollectionFS wiki!
 [[How-to: Customize the file key / folders in the S3 Bucket]]  
 
 ### File/Image Manipulation
-[[How-to: Create square thumbnails]]
+[[How-to: Create square thumbnails]]  
 [[How-to: Convert image to a different format]]  
 [[How-to: Convert a file already stored]]  
