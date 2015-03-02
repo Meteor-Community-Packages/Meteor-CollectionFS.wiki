@@ -18,7 +18,7 @@ created.
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Important Notes](#important-notes)
-- [Installation](#installation)
+- [[Installation|Install]]
   - [Converting From Pre-0.9.0 Meteor](#converting-from-pre-090-meteor)
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
