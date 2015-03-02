@@ -1,4 +1,8 @@
 Welcome to the Meteor-CollectionFS wiki!
+
+# Primary documentation
+[[Installation|Install]]
+
 # Example Code
 
 [[Insert One or More Files From File Input]]  
