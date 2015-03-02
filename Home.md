@@ -11,7 +11,8 @@ created.
 # Primary documentation
 
 [[Introduction]]   
-[[Installation|Install]]
+[[Installation|Install]]   
+[[Getting Started]]   
 
 # Example Code
 
