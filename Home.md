@@ -36,7 +36,7 @@ created.
 
 # How-tos
 ## Upgrade
-[[How-to: Convert from Pre-0.9.0 Meteor]]  
+[[Upgrade from pre 0.9.0 Meteor]]  
 
 ## Display
 [[Display an Uploaded Image]]    
