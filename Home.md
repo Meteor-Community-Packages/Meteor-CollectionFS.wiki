@@ -27,14 +27,13 @@ created.
 
 # Example Code
 
+## Insert
 [[Insert One or More Files From File Input]]  
 [[Insert One Or More Files Dropped on an Element]]  
 [[Insert One File From a Remote URL]]  
 [[Insert from a Buffer on the Server]]  
 [[Insert from a Stream on the Server]]  
 
-
-# How-tos
 ## Display
 [[Display an Uploaded Image]]    
 
