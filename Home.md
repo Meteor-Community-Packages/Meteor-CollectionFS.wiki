@@ -37,6 +37,8 @@ created.
 # How-tos
 
 [[How-to: Convert fro Pre-0.9.0 Meteor]]  
+### Display
+[[Display an Uploaded Image]]    
 
 ### Download
 [[How-to: Provide a download button]]  
