@@ -35,24 +35,25 @@ created.
 
 
 # How-tos
+## Upgrade
+[[How-to: Convert from Pre-0.9.0 Meteor]]  
 
-[[How-to: Convert fro Pre-0.9.0 Meteor]]  
-### Display
+## Display
 [[Display an Uploaded Image]]    
 
-### Download
+## Download
 [[How-to: Provide a download button]]  
 [[How-to: Customize the HTTP URLs and Headers]]  
 
-### Metadata
+## Metadata
 [[How-to: Add custom metadata to a file before inserting]]  
 [[How-to: Update existing file's metadata]]  
 
-### Storage Adapters
+## Storage Adapters
 [[How-to: Customize the folders on the filesystem]]  
 [[How-to: Customize the file key / folders in the S3 Bucket]]  
 
-### File/Image Manipulation
+## File/Image Manipulation
 [[How-to: Create square thumbnails]]  
 [[How-to: Convert image to a different format]]  
 [[How-to: Convert a file already stored]]  
