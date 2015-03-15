@@ -5,7 +5,7 @@ file extensions, or file sizes in a FS.Collection. Use the `filter` option.
 Images = new FS.Collection("images", {
   filter: {
     maxSize: 1048576, //in bytes
-    allow: {m
+    allow: {
       contentTypes: ['image/*'],
       extensions: ['png']
     },
