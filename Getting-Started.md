@@ -1,3 +1,5 @@
+> **Before you start…** One of the best ways to learn how CollectionFS works is to enable debug mode. Set `FS.debug = true` in a location that loads early to see additional logging.
+
 The first step in using this package is to define a `FS.Collection`.
 
 *common.js:*
