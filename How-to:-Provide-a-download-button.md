@@ -15,7 +15,7 @@ Use the `url` method with `download` option in your markup:
   <div class="fileList">
     {{#each files}}
       <div class="file">
-        <strong>{{this.name}}</strong> <a href="{{this.url download=true}}" class="btn btn-primary">Download</a>
+        <strong>{{this.name}}</strong> <a href="{{this.url download=true}}" class="btn btn-primary" target="_parent">Download</a>
       </div>
     {{/each}}
   </div>
