@@ -119,7 +119,7 @@ When you are using publish-with-relations package define `files` property as a c
 
 ```javascript
 ...
-mappings: [{reverse: false, collection: Photos.files, key: photoId}];
+mappings: [{reverse: true, collection: Photos.files, key: 'photoId'}];
 ...
 ```
 
