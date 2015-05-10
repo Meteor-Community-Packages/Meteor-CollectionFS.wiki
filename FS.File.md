@@ -115,6 +115,7 @@ You need to ensure that the client is subscribed to the related photo document, 
 There are packages on atmosphere, such as
 [publish-with-relations](https://atmospherejs.com/package/publish-with-relations) and
 [smart-publish](https://atmospherejs.com/package/smart-publish), that attempt to make this easy.
+When you are using publish-with-relations package define `files` property as a collection parameter (e.g. mappings: [{reverse: false, collection: Photos.files, key: photoId}]).
 
 In simple cases, you may also be able to return an array from [Meteor.publish](http://docs.meteor.com/#/full/meteor_publish):
 
