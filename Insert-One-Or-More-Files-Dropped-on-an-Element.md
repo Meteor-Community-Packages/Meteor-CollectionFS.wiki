@@ -1,4 +1,4 @@
-Install the `ui-dropped-event` package. It adds the `dropped` event to the Meteor templates.
+Install the `raix:ui-dropped-event` package. It adds the `dropped` event to the Meteor templates.
 
 > Note the `FS.Utility.eachFile` utility function - it supports files from both `<input>` and `dropped` files.
 
