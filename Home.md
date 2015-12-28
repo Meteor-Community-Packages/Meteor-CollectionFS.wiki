@@ -35,6 +35,9 @@ created.
 [[Insert from a Buffer on the Server]]  
 [[Insert from a Stream on the Server]]  
 
+## Insert and Upload Events
+[[Event Listeners for different stages of file insert/upload]]
+
 ## Display
 [[Display an Uploaded Image]]    
 
