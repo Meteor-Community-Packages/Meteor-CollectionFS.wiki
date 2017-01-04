@@ -79,7 +79,7 @@ These methods can all be used as UI helpers, too:
 
 Also, rather than setting the `data` property directly, you should use the `attachData` method.
 
-[Check out the full public API for `FS.File`](https://github.com/CollectionFS/Meteor-cfs-file/blob/master/api.md).
+[Check out the full public API for `FS.File`](https://github.com/CollectionFS/Meteor-CollectionFS/blob/devel/packages/file/api.md).
 
 ## Storing FS.File references in your objects
 
